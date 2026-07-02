@@ -50,6 +50,8 @@ export async function POST(req: NextRequest) {
   return NextResponse.json(contractor, { status: 201 });
 }
 
+export const dynamic = "force-dynamic";
+
 export async function GET() {
   const contractors = await db.contractor.findMany({
     include: {
